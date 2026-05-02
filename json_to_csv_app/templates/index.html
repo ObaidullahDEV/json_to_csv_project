@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON to CSV Appender</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header style="position: relative;">
+            <button id="theme-toggle" class="btn secondary" style="position: absolute; right: 0; top: 0; padding: 8px 12px; font-size: 0.9rem;">🌓 Toggle Dark Mode</button>
+            <h1>JSON Data Appender</h1>
+            <p>Upload JSON files or paste raw JSON. Data is flattened and continuously appended to a master CSV file.</p>
+        </header>
+
+        <div class="main-content">
+            <div class="upload-section">
+                <div id="drop-zone" class="drop-zone">
+                    <span class="drop-icon">📄</span>
+                    <p>Drag & Drop your JSON file here</p>
+                    <p class="small-text">or</p>
+                    <label for="file-upload" class="custom-file-upload">
+                        Browse Files
+                    </label>
+                    <input id="file-upload" type="file" accept=".json"/>
+                    <div id="selected-file-name" class="file-name"></div>
+                </div>
+
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+                <div class="texture-section">
+                    <label for="raw-json">Paste Raw JSON Text:</label>
+                    <textarea id="raw-json" rows="6" placeholder='{"key": "value"}'></textarea>
+                </div>
+
+                <div class="actions">
+                    <button id="upload-btn" class="btn primary">Upload & Append</button>
+                    <button id="reset-btn" class="btn danger">Reset CSV</button>
+                    <button id="download-btn" class="btn secondary">Download CSV</button>
+                </div>
+
+                <div id="message-container" class="message hidden"></div>
+            </div>
+
+            <div class="stats-section">
+                <div class="stat-card">
+                    <h3>Total Rows</h3>
+                    <p id="total-rows">{{ rows }}</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Columns</h3>
+                    <p id="total-cols">{{ cols }}</p>
+                </div>
+            </div>
+            
+            <div class="preview-section">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h3 style="margin-bottom: 0;">CSV Preview (Last Updated)</h3>
+                    <div class="pagination" style="display: flex; gap: 10px; align-items: center;">
+                        <button id="prev-page" class="btn secondary" style="padding: 4px 10px; font-size: 0.8rem;">Prev</button>
+                        <span id="page-info" style="font-size: 0.9rem; font-weight: 500;">Page 1</span>
+                        <button id="next-page" class="btn secondary" style="padding: 4px 10px; font-size: 0.8rem;">Next</button>
+                    </div>
+                </div>
+                <div class="table-container">
+                    <table id="preview-table">
+                        <thead>
+                            <tr id="preview-headers"></tr>
+                        </thead>
+                        <tbody id="preview-body">
+                            <tr><td colspan="100%" class="text-center">Loading preview...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const currentTheme = localStorage.getItem('theme') || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+
+        if (currentTheme === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            let theme = document.documentElement.getAttribute('data-theme');
+            if (theme === 'dark') {
+                document.documentElement.removeAttribute('data-theme');
+                localStorage.setItem('theme', 'light');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+    </script>
+</body>
+</html>

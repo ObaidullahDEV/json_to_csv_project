@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "contact": {
+      "email": "john@example.com",
+      "phone": "555-1234",
+      "address": {
+        "street": "123 Main St",
+        "city": "New York",
+        "state": "NY",
+        "zip": "10001"
+      }
+    },
+    "employment": {
+      "title": "Senior Engineer",
+      "department": "Engineering",
+      "startDate": "2020-01-15"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "contact": {
+      "email": "jane@example.com",
+      "phone": "555-5678",
+      "address": {
+        "street": "456 Oak Ave",
+        "city": "Boston",
+        "state": "MA",
+        "zip": "02101"
+      }
+    },
+    "employment": {
+      "title": "Product Manager",
+      "department": "Product",
+      "startDate": "2021-06-01"
+    }
+  }
+]

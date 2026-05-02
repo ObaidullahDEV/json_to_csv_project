@@ -1,0 +1,203 @@
+[
+  {
+    "identification": {
+      "brand": "TechCorp",
+      "series": "Zenith",
+      "model_name": "ProBook 15",
+      "model_number": "PB15-2026",
+      "manufacturer_part_number": "TC-PB15-001",
+      "sku": "SKU12345",
+      "ean": "1234567890123",
+      "upc": "123456789012",
+      "launch_date": "2026-01-15",
+      "release_year": 2026,
+      "discontinued": false
+    },
+    "processor": {
+      "cpu_brand": "Intel",
+      "cpu_model": "Core Ultra 7 155H",
+      "processor_family": "Meteor Lake",
+      "generation": "14th Gen",
+      "architecture": "x86_64",
+      "core_count": 16,
+      "thread_count": 22,
+      "base_clock_ghz": 1.4,
+      "boost_clock_ghz": 4.8,
+      "cache_mb": 24,
+      "integrated_graphics": "Intel Arc Graphics",
+      "process_node_nm": 4
+    },
+    "ai_features": {
+      "npu_present": true,
+      "npu_performance_tops": 34,
+      "copilot_plus_ready": true
+    },
+    "graphics": {
+      "gpu_type": "Dedicated",
+      "gpu_brand": "NVIDIA",
+      "gpu_model": "RTX 4060 Laptop GPU",
+      "dedicated_memory_gb": 8,
+      "memory_type": "GDDR6",
+      "gpu_tgp_watts": 100,
+      "mux_switch": true,
+      "advanced_optimus": true,
+      "external_gpu_support": true
+    },
+    "memory": {
+      "installed_ram_gb": 32,
+      "ram_type": "LPDDR5X",
+      "ram_speed_mhz": 7467,
+      "ram_slots_total": 0,
+      "ram_slots_used": 0,
+      "max_supported_ram_gb": 32,
+      "upgradeable": false
+    },
+    "storage": {
+      "primary_storage_type": "NVMe SSD",
+      "primary_storage_capacity_gb": 1024,
+      "secondary_storage_present": false,
+      "secondary_storage_type": null,
+      "secondary_storage_capacity_gb": 0,
+      "ssd_interface": "PCIe 4.0 x4",
+      "storage_slots_total": 2,
+      "expandable_storage": true
+    },
+    "display": {
+      "screen_size_inches": 15.6,
+      "resolution": "QHD+",
+      "resolution_width_px": 2560,
+      "resolution_height_px": 1600,
+      "pixel_density_ppi": 193,
+      "panel_type": "OLED",
+      "aspect_ratio": "16:10",
+      "refresh_rate_hz": 120,
+      "response_time_ms": 0.2,
+      "brightness_nits": 500,
+      "color_gamut": "100% DCI-P3",
+      "screen_to_body_ratio_percent": 90,
+      "touchscreen": true,
+      "anti_glare": false,
+      "hdr_support": true,
+      "adaptive_sync": "G-SYNC",
+      "dolby_vision_support": true,
+      "blue_light_filter": true
+    },
+    "battery": {
+      "battery_capacity_wh": 85,
+      "battery_cells": 6,
+      "estimated_battery_life_hours": 12.5,
+      "fast_charging_supported": true,
+      "charger_wattage": 130,
+      "charging_port_type": "USB-C",
+      "usb_c_charging_supported": true
+    },
+    "performance": {
+      "performance_profiles": "Quiet, Balanced, Performance",
+      "thermal_design": "Dual Fan, Vapor Chamber",
+      "max_noise_level_db": 45
+    },
+    "keyboard_and_input": {
+      "keyboard_type": "Chiclet",
+      "backlit_keyboard": true,
+      "rgb_lighting": true,
+      "numeric_keypad": false,
+      "trackpad_type": "Glass Precision Window",
+      "fingerprint_sensor": true,
+      "face_unlock": true
+    },
+    "camera": {
+      "webcam_resolution": "1080p FHD",
+      "infrared_camera": true,
+      "privacy_shutter": true,
+      "windows_hello_support": true,
+      "auto_framing": true
+    },
+    "audio": {
+      "speaker_count": 4,
+      "speaker_power_watts": 8,
+      "audio_technology": "Smart Amp",
+      "dolby_atmos_support": true,
+      "microphone_count": 3,
+      "noise_cancellation": true
+    },
+    "connectivity": {
+      "wifi_version": "Wi-Fi 7",
+      "wifi_chipset": "Intel BE200",
+      "wifi_max_bandwidth_mbps": 5800,
+      "bluetooth_version": "5.4",
+      "bluetooth_chipset": "Intel",
+      "ethernet_port": false,
+      "cellular_support": false
+    },
+    "ports": {
+      "usb_type_a_ports": 2,
+      "usb_type_a_version": "3.2 Gen 2",
+      "usb_type_c_ports": 2,
+      "usb_type_c_version": "Thunderbolt 4",
+      "usb_c_power_delivery": true,
+      "usb_c_display_output": true,
+      "thunderbolt_ports": 2,
+      "thunderbolt_version": "4",
+      "hdmi_ports": 1,
+      "hdmi_version": "2.1",
+      "audio_jack_3_5mm": true,
+      "sd_card_reader": true
+    },
+    "build_and_design": {
+      "material": "CNC Aluminum",
+      "weight_kg": 1.85,
+      "thickness_mm": 17.5,
+      "width_mm": 354,
+      "depth_mm": 240,
+      "hinge_type": "180 Degree ErgoLift",
+      "military_grade_certification": true
+    },
+    "cooling": {
+      "cooling_system_type": "Active",
+      "fan_count": 2,
+      "heat_pipes": 4,
+      "vapor_chamber": true
+    },
+    "upgradeability": {
+      "ram_upgradeable": false,
+      "storage_upgradeable": true,
+      "battery_replaceable": true,
+      "wifi_card_replaceable": false
+    },
+    "sensors": {
+      "ambient_light_sensor": true,
+      "accelerometer": true,
+      "gyroscope": true,
+      "hall_sensor": true
+    },
+    "software": {
+      "operating_system": "Windows 11 Home",
+      "os_version": "23H2",
+      "preinstalled_software": "TechCorp Command Center, McAfee LiveSafe (30-day trial)",
+      "office_suite_included": false
+    },
+    "security": {
+      "tpm_version": "2.0",
+      "kensington_lock_slot": true,
+      "secure_boot": true,
+      "bios_password_support": true
+    },
+    "sustainability": {
+      "energy_star_certified": true,
+      "rohs_compliant": true,
+      "recycled_material_percent": 30,
+      "carbon_neutral_certified": false
+    },
+    "warranty": {
+      "warranty_period_years": 1,
+      "warranty_type": "Limited Hardware",
+      "international_warranty": true
+    },
+    "computed": {
+      "performance_tier": "High-End",
+      "gaming_capability_level": "Enthusiast",
+      "creator_score": 92,
+      "portability_score": 85
+    }
+  }
+]
